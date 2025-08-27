@@ -1,0 +1,9 @@
+[
+  "tests/test_endpoints.py::test_chain_latest",
+  "tests/test_endpoints.py::test_claim_finalization",
+  "tests/test_endpoints.py::test_claim_finalization_not_found",
+  "tests/test_endpoints.py::test_health_check",
+  "tests/test_endpoints.py::test_oracle_metrics",
+  "tests/test_endpoints.py::test_status_endpoint",
+  "tests/test_endpoints.py::test_submit_claim"
+]
